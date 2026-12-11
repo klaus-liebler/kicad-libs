@@ -1,0 +1,234 @@
+(footprint "LED_1206_3216Metric_ReverseMount_Hole2.1x2.4mm_C2827254"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "LED SMD 1206 (3216 Metric), reverse mount, for LCSC C2827254 (TUOZHAN P2-1206RTCS2-0.9T-F, body 3.2x1.6x0.9 mm, lens dome 1.8 mm long). NPTH slot 2.1x2.4 mm (KiCad standard 1.8 mm had zero clearance to the 1.8 mm dome, JLC could not place it). Pads 0.9x1.75 mm at +-1.70 mm, 0.2 mm copper web to slot. Datasheet: https://www.lcsc.com/datasheet/C2827254.pdf")
+	(tags "diode LED reverse 1206 C2827254")
+	(property "Reference" "REF**"
+		(at 0 -2.2 0)
+		(layer "F.SilkS")
+		(uuid "6d0b1219-6cc5-449e-87e8-f421f48b64bc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "LED_1206_3216Metric_ReverseMount_Hole2.1x2.4mm_C2827254"
+		(at 0 2.2 0)
+		(layer "F.Fab")
+		(uuid "d233ca82-d65b-4acb-ae12-80f738c26a0b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.lcsc.com/datasheet/C2827254.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "acf3e88c-9a62-4c09-94f8-b7cef63b7ee4")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Reverse-mount LED 1206, LCSC C2827254"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d8367efd-0813-48c0-9269-df18418524dc")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC" "C2827254"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "992bf1cd-51be-4cee-b10f-57455cd08cf0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -2.46 -1.46)
+		(end -2.46 1.46)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c6869d1f-0a7e-49ac-8ea1-b0773b80cf35")
+	)
+	(fp_line
+		(start -2.46 1.46)
+		(end 1.6 1.46)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "980ab421-e863-4588-b608-b22379244cba")
+	)
+	(fp_line
+		(start 1.6 -1.46)
+		(end -2.46 -1.46)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "eaac2a75-43fe-48ae-a2e8-1443d0c020bc")
+	)
+	(fp_line
+		(start -2.45 -1.46)
+		(end 2.45 -1.46)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "edf2ee0c-1064-4d31-8aa8-36cdcbf42214")
+	)
+	(fp_line
+		(start 2.45 -1.46)
+		(end 2.45 1.46)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "24003b5c-140d-4f5d-9a7d-c4d0cc87f029")
+	)
+	(fp_line
+		(start 2.45 1.46)
+		(end -2.45 1.46)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f1b4f6ab-6c36-43a0-afb4-bdd4ef44c91a")
+	)
+	(fp_line
+		(start -2.45 1.46)
+		(end -2.45 -1.46)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4beb1e4c-6bc5-4bd0-91e0-288129a19c60")
+	)
+	(fp_line
+		(start -1.6 -0.4)
+		(end -1.6 0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4ecc3592-5e25-465b-a1ee-b0d78fc27312")
+	)
+	(fp_line
+		(start -1.6 0.8)
+		(end 1.6 0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6cb65f01-8a25-41eb-a6fb-aa1f294355a0")
+	)
+	(fp_line
+		(start -1.2 -0.8)
+		(end -1.6 -0.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d18521fd-a594-4f37-abb8-b7acdca4d157")
+	)
+	(fp_line
+		(start 1.6 -0.8)
+		(end -1.2 -0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "31a93191-81c7-43a9-966c-104a4a7a0332")
+	)
+	(fp_line
+		(start 1.6 0.8)
+		(end 1.6 -0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d5c486fe-e07a-43c5-9926-4e2ba5d3b620")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "9377aeba-c4d3-4b9b-bcbf-8cae36ef98aa")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(pad "" np_thru_hole oval
+		(at 0 0)
+		(size 2.1 2.4)
+		(drill oval 2.1 2.4)
+		(layers "*.Cu" "*.Mask")
+		(uuid "ba2b6513-9552-4017-b13a-2a57a9cf26ed")
+	)
+	(pad "1" smd roundrect
+		(at -1.7 0)
+		(size 0.9 1.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "e05806fd-79bc-4856-9ac6-4efd12c02d74")
+	)
+	(pad "2" smd roundrect
+		(at 1.7 0)
+		(size 0.9 1.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "a693b766-a933-4a71-aae3-dc76fdf3e6b4")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_1206_3216Metric_ReverseMount.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
